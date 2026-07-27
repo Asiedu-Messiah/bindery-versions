@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bindery — sell what you teach</title>
+  <meta name="description" content="Bindery puts your storefront, email list, and checkout in one place. Sell courses, downloads, and memberships with no cut taken from your sales.">
+
+  <!-- Open Graph / social -->
+  <meta property="og:title" content="Bindery — sell what you teach">
+  <meta property="og:description" content="Courses, downloads, and memberships in one place. Open a shop by Friday.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><span></span>Bindery</a>
+    <nav class="nav-links">
+      <a href="#build">How it works</a>
+      <a href="courses.html">Courses</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#">Help</a>
+    </nav>
+    <a class="btn btn-primary" href="#pricing">Start free</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">For people who teach one thing well</p>
+        <h1>Open a shop by <em>Friday</em>.</h1>
+        <p class="hero-sub">Courses, downloads, and memberships in one place. No plugins to wire up, no developer to wait on, no cut taken from your sales.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#pricing">Start free</a>
+          <a class="btn btn-ghost" href="#build">See how it works</a>
+        </div>
+        <p class="hero-note">Free to build. Pay when you're ready to sell.</p>
+      </div>
+
+      <div class="builder">
+        <div class="builder-head">
+          <h2>Try it: pick what you'll sell</h2>
+        </div>
+        <div class="picker">
+          <button class="pick" aria-pressed="true" data-id="course">
+            <span class="tick" aria-hidden="true">✓</span>
+            <span class="pick-label">A course</span>
+            <span class="pick-meta">$149</span>
+          </button>
+          <button class="pick" aria-pressed="true" data-id="download">
+            <span class="tick" aria-hidden="true">✓</span>
+            <span class="pick-label">A download</span>
+            <span class="pick-meta">$24</span>
+          </button>
+          <button class="pick" aria-pressed="false" data-id="membership">
+            <span class="tick" aria-hidden="true">✓</span>
+            <span class="pick-label">A membership</span>
+            <span class="pick-meta">$12/mo</span>
+          </button>
+          <button class="pick" aria-pressed="false" data-id="coaching">
+            <span class="tick" aria-hidden="true">✓</span>
+            <span class="pick-label">Coaching sessions</span>
+            <span class="pick-meta">$90</span>
+          </button>
+        </div>
+
+        <div class="shopfront">
+          <div class="shop-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="shop-url">marisols.bindery.shop</span>
+          </div>
+          <div class="shop-body">
+            <div class="shop-name">Marisol's Pottery Studio</div>
+            <div class="shop-bio">Hand-building and glaze work, taught slowly.</div>
+            <div class="shop-items" id="shopItems" aria-live="polite"></div>
+            <div class="shop-total"><span>Storefront</span><b id="shopCount">2 items</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-in">
+      <div class="stat"><b>0%</b><span>Transaction fee</span></div>
+      <div class="stat"><b>1 day</b><span>Median time to first sale</span></div>
+      <div class="stat"><b>44k</b><span>Shops open</span></div>
+      <div class="stat"><b>7 min</b><span>Setup, start to finish</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="build">
+    <div class="sec-head">
+      <p class="eyebrow">The whole job, in order</p>
+      <h2>Four things stand between you and your first sale.</h2>
+      <p>Most tools solve one of them and leave you to stitch the rest together. Bindery does all four, which is the only reason it fits in an afternoon.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-verb">Make it</div>
+        <div>
+          <h3>Upload the thing you already made</h3>
+          <p>Drag in video, PDFs, audio, or a folder of files. Bindery handles the encoding and hosting, so a 4GB lesson upload behaves the same as a one-page worksheet.</p>
+          <ul><li>video hosting</li><li>drip scheduling</li><li>student progress</li><li>quizzes</li></ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-verb">Price it</div>
+        <div>
+          <h3>Charge once, monthly, or whatever fits</h3>
+          <p>Set a price, a payment plan, or let people pay what they want. Bundles and coupons take about a minute each, and you can change any of it after launch without breaking existing buyers.</p>
+          <ul><li>one-time</li><li>subscriptions</li><li>payment plans</li><li>bundles</li><li>coupons</li></ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-verb">Sell it</div>
+        <div>
+          <h3>A storefront and an email list that know about each other</h3>
+          <p>Your shop, checkout, and emails live in the same place, so a purchase can trigger a welcome sequence without a Zap in between. Write to everyone, or just to the people who bought the pottery course.</p>
+          <ul><li>storefront</li><li>email campaigns</li><li>segments</li><li>affiliates</li></ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-verb">Get paid</div>
+        <div>
+          <h3>The money arrives without a middle step</h3>
+          <p>Payouts go straight to your bank on your schedule. Bindery takes no percentage of a sale on any paid plan — you pay for the plan and keep the rest.</p>
+          <ul><li>instant payouts</li><li>tax handling</li><li>refunds</li><li>revenue reports</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Three plans. No cut of your sales.</h2>
+        <p>Build the whole shop for free. You only need a plan on the day you want to take money.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Free</h3>
+          <p class="who">For setting things up before you're ready to launch.</p>
+          <p class="price">$0<small> / month</small></p>
+          <ul>
+            <li>Storefront and one product</li>
+            <li>Email list up to 100 people</li>
+            <li>8% fee on any sale</li>
+          </ul>
+          <a class="btn btn-onDark" href="#">Start free</a>
+        </div>
+        <div class="card featured">
+          <span class="tag">Most shops start here</span>
+          <h3>Shopkeeper</h3>
+          <p class="who">For selling courses, downloads, and memberships without limits.</p>
+          <p class="price">$39<small> / month</small></p>
+          <ul>
+            <li>Unlimited products and students</li>
+            <li>Email list up to 5,000</li>
+            <li>Affiliates and coupons</li>
+            <li>No transaction fee</li>
+          </ul>
+          <a class="btn" href="#">Start 14-day trial</a>
+        </div>
+        <div class="card">
+          <h3>Workshop</h3>
+          <p class="who">For shops with a team, or more than one thing running at once.</p>
+          <p class="price">$89<small> / month</small></p>
+          <ul>
+            <li>Everything in Shopkeeper</li>
+            <li>Email list up to 25,000</li>
+            <li>Five staff seats</li>
+            <li>Custom domain and code editing</li>
+          </ul>
+          <a class="btn btn-onDark" href="#">Start 14-day trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote wrap">
+    <blockquote>I stopped paying for four things I barely understood.</blockquote>
+    <cite>Marisol Vega — pottery teacher, Oaxaca</cite>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><span></span>Bindery</a>
+        <p style="color:var(--slate);font-size:.9rem;margin-top:.6rem;max-width:26ch">The shop, the list, and the checkout in one place.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul><li><a href="courses.html">Courses</a></li><li><a href="#">Downloads</a></li><li><a href="#">Memberships</a></li><li><a href="#">Email</a></li></ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul><li><a href="#">Guides</a></li><li><a href="#">Examples</a></li><li><a href="#">Blog</a></li></ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+    </div>
+    <p class="foot-bottom">Bindery — fictional company, built as a student design exercise.</p>
+  </div>
+</footer>
+
+<script src="js/builder.js" defer></script>
+</body>
+</html>
